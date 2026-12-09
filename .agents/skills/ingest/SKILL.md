@@ -20,8 +20,9 @@ The knowledge base compiles what arrived; the files stay where they are.
    you were not asked to read, and do not decode a binary you cannot.
 3. Choose the depth per item. **Deep**: read it all and write the pages below.
    **Shallow**: read enough to say what it is and write only its `reference`
-   page with a three-to-five sentence summary. Shallow is the default for a
-   large or low-priority file; the person can ask for deep later.
+   page, with a short summary that lets someone decide later whether to take
+   it deep. Shallow is the default for a large or low-priority file; the
+   person can ask for deep later.
 
 ## Discuss
 
