@@ -63,11 +63,12 @@ contents/<folder>/       folders irori connects: Inbox/, source/, output/; never
 | add a procedure | `.agents/skills/<name>/SKILL.md` (below) |
 | take a newer template | copy its `AGENTS.md` and skills over yours; your declaration, pages and `.irori/` stay yours |
 
-A skill's `name` equals its directory, its `description` is at most 400
-characters, and the file is under 16 KiB. It names the pages whose criteria it
-applies rather than restating them. Optional `metadata.roles` and
-`metadata.projects` (comma- or space-separated names) narrow whom irori lists it
-for; this is a view, not a permission. To retire a skill, replace its
+Follow [irori's skill format](https://github.com/DeL-TaiseiOzaki/irori/blob/main/docs/SKILLS.md#where-skills-live).
+Match the skill's `name` to its directory and give it a short `description`.
+Refer to the pages that define its criteria to keep the rules in one place.
+Optional `metadata.roles` and `metadata.projects` (comma- or space-separated
+names) filter the list for each reader. They do not change permissions.
+To retire a skill, replace its
 `SKILL.md` with a `RETIRED.md` holding `retired` (`YYYY-MM-DD`), `reason` (at
 most 400 characters) and an optional `replacement`, but no `name` or
 `description`; never reuse the name.

@@ -46,10 +46,10 @@ There is no build, test or lint command for the template itself, and inventing
 a toolchain for a Markdown repository is out of scope. For a change here:
 
 - read the diff and check relative links resolve;
-- for a skill: `name` equals the directory name, `description` is at most 400
-  characters, and the file is under 16 KiB (irori's limits); `metadata.roles`
-  and `metadata.projects`, when present, hold at most 20 names each of letters,
-  digits, `-` and `_`, each at most 64 characters;
+- for a skill, check that `name` equals the directory name and validate
+  `SKILL.md` against [irori's skill format](https://github.com/DeL-TaiseiOzaki/irori/blob/main/docs/SKILLS.md#where-skills-live).
+  Check any `metadata.roles` and `metadata.projects` against its
+  [audience rules](https://github.com/DeL-TaiseiOzaki/irori/blob/main/docs/SKILLS.md#roles-and-projects).
 - for `.property/property.json`: it parses as JSON with `schemaVersion` 1;
   every key in `required` and in a type's `required` is a declared property;
   every `default` is one of its `options`; every type has a unique `heading`
